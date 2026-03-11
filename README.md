@@ -14,8 +14,7 @@ In this tutorial, you'll build a Zarf package for [ArgoCD](https://argo-cd.readt
 ## Prerequisites
 
 - [Zarf installed](https://docs.zarf.dev/getting-started/install/) and on your `PATH`
-- A Kubernetes cluster with `kubectl` configured to reach it
-- [Helm](https://helm.sh/docs/intro/install/) installed
+- A Kubernetes cluster
 
 ### Kubernetes Options
 
@@ -31,8 +30,15 @@ Any local cluster will work. Some common choices:
 Whichever you choose, verify your cluster is reachable before starting:
 
 ```bash
-kubectl cluster-info
+zarf tools kubectl cluster-info
 ```
+
+Then initialize your cluster for with the required Zarf infrastructure:
+```bash
+zarf init
+```
+
+Select `y` to confirm deploying the package and `y` for the `git-server` component.
 
 ## Tutorial Structure
 
