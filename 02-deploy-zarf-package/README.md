@@ -61,13 +61,6 @@ zarf tools kubectl port-forward -n argocd service/argocd-server 42000:80
 Then open your browser to [http://localhost:42000](http://localhost:42000).
 
 
-## Conclusion
-
-You've built and deployed a complete Zarf package end-to-end. From here, Zarf has a lot more to offer for air-gapped software delivery:
-
-- Browse the [Zarf examples](https://github.com/zarf-dev/zarf/tree/main/examples) for more complex package configurations
-- Read the [Zarf documentation](https://docs.zarf.dev) for the full feature set
-
 ---
 
-**Back:** [Part 1: Create a Zarf Package](../01-create-zarf-package/README.md)
+**Back:** [Part 1: Create a Zarf Package](../01-create-zarf-package/README.md) | **Next:** [Part 3: Inspect a Zarf Package](../03-inspect-zarf-package/README.md)

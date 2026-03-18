@@ -10,6 +10,7 @@ In this tutorial, you'll build a Zarf package for [ArgoCD](https://argo-cd.readt
 - How to use `zarf dev find-images` to discover required container images
 - How to build a Zarf package tarball
 - How to deploy a Zarf package to a Kubernetes cluster
+- How to inspect and remove a deployed package
 
 ## Prerequisites
 
@@ -46,5 +47,14 @@ Select `y` to confirm deploying the package and `y` for the `git-server` compone
 |------|-------------|
 | [Part 1: Create a Zarf Package](./01-create-zarf-package/README.md) | Author a `zarf.yaml`, discover images, and build the package tarball |
 | [Part 2: Deploy a Zarf Package](./02-deploy-zarf-package/README.md) | Deploy the package to your cluster and access ArgoCD |
+| [Part 3: Inspect a Zarf Package](./03-inspect-zarf-package/README.md) | Inspect package contents, deployed state, and remove a package |
 
-Work through the parts in order — Part 2 depends on the package tarball produced in Part 1.
+Work through the parts in order — each part builds on the state from the previous one.
+
+## Next Steps
+
+After completing the tutorial, there's a lot more to explore with Zarf:
+
+- Browse the [Zarf examples](https://github.com/zarf-dev/zarf/tree/main/examples) for more complex package configurations (multi-component packages, OCI publishing, custom variables, etc.)
+- Read the [Zarf documentation](https://docs.zarf.dev) for the full feature set
+- Try packaging your own application — start with a skeleton `zarf.yaml` and iterate from there
